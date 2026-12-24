@@ -243,15 +243,78 @@ JARVIS_UPDATE_REPO=beratb7/asistanjarvis
 # GITHUB_TOKEN=
 
 ================================================================================
-6. TELEFONDAN UZAKTAN ERİŞİM (İSTEĞE BAĞLI - NGROK)
+6.TELEFONDAN UZAKTAN KONTROL VE CANLI EKRAN İZLEME (ÜCRETSİZ & SINIRSIZ)
 ================================================================================
-Telefonunuzdan bilgisayarınızdaki Jarvis'e uzaktan bağlanmak isterseniz:
-1) https://ngrok.com/download adresinden güncel ngrok'u indirin ve
-   PATH'e ekleyin (veya Jarvis klasörüne koyun).
-2) Ücretsiz ngrok hesabı açıp paneldeki "Your Authtoken" değerini
-   kopyalayın.
-3) Jarvis -> Ayarlar -> API Anahtarları bölümündeki NGROK_AUTHTOKEN
-   alanına yapıştırıp kaydedin.
+Bilgisayarınızı ev dışından da iPhone veya Android telefonunuzdan tam
+
+ekran uygulama gibi kontrol edebilirsiniz.
+
+
+
+A) Bilgisayarda tek seferlik sınırsız tünel kurulumu (Cloudflare Tunnel):
+
+   1) PowerShell'i açıp şu komutu çalıştırın:
+
+        winget install Cloudflare.cloudflared
+
+      (Ücretsizdir, trafik/GB limiti yoktur, hesap gerektirmez.)
+
+   2) Jarvis'i açıp sol alttaki Ayarlar (dişli) simgesine tıklayın.
+
+   3) "Eşleştirme Kodu" kutusuna sadece sizin bileceğiniz benzersiz bir
+
+      kod yazıp "Kodu Kaydet" deyin (ör. ahmet-pc-8492).
+
+   4) "Jarvis açıldığında uzaktan bağlantıyı (Dış Ağ Tüneli) otomatik
+
+      başlat" kutusunu işaretleyin.
+
+   5) "Dış Ağ Tüneli Başlat (Cloudflare)" butonuna basın.
+
+
+
+B) Telefona tam ekran uygulama olarak ekleme (iPhone & Android):
+
+   1) Telefonunuzun tarayıcısında (iPhone'da Safari) şu sabit adresi açın:
+
+        https://beratb7.github.io/asistanjarvis/
+
+   2) Safari'de Paylaş -> "Ana Ekrana Ekle" (Android'de "Ana ekrana ekle")
+
+      seçeneğine dokunun.
+
+   3) Ana ekranda oluşan J.A.R.V.I.S simgesini açıp bilgisayarda
+
+      belirlediğiniz Eşleştirme Kodunu bir kez girin ve "Kaydet ve Bağlan"
+
+      deyin.
+
+
+
+* Güvenlik Notu:
+
+  - Eşleştirme Kodu olarak "jarvis" veya "1234" gibi kolay tahmin edilen
+
+    kelimeler yerine benzersiz bir kod seçin.
+
+  - Mobil erişim PIN kodunu Ayarlar'dan kendi kişisel PIN'inizle değiştirin.
+
+
+
+* Canlı Ekran İpuçları:
+
+  - Tam ekranda "90°" tuşuyla ekranı yatay moda alabilir, çubuklar 2,4 sn
+
+    sonra otomatik gizlenince tam kenarsız izleyebilirsiniz.
+
+  - "Akıcı HD" (yüksek FPS), "HD Net" (4:4:4 keskin yazı) ve "Ultra 2K"
+
+    modları arasında tek dokunuşla geçiş yapabilirsiniz.
+
+  - "Tıkla: AÇIK" moduyla ekrana dokunarak PC'de tıklama, çift tıklama,
+
+    basılı tutarak sağ tık ve Türkçe klavye yazımı yapabilirsiniz.
+
 
 
 ================================================================================
